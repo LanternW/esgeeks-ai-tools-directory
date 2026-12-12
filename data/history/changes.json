@@ -2,184 +2,6 @@
   "events": [
     {
       "date": "2026-11-03",
-      "id": "github:eren23/openflipbook",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:enmerasoftware/ai-design-check",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "huggingface:xiaomi-research/xiaomi-ocr-0",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:mem.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:nekton.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:limitless.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:sybill.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:read.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:consensus.app/search",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:scite.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:scispace.com",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:storm.genie.stanford.edu",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:alphaxiv.org",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:asreview.nl",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:rayyan.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:paper2agent.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:arena.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:artificialanalysis.ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:imgsys.org/rankings",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:platform.openai.com/docs/guides/code",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "web:blog.replit.com/ai",
-      "type": "review"
-    },
-    {
-      "date": "2026-11-03",
-      "id": "curated:pika.art",
-      "type": "updated",
-      "fields": [
-        "description.original"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:anil-matcha/open-duet",
-      "type": "updated",
-      "fields": [
-        "description.original"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:can1357/oh-my-pi",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:copilotkit/copilotkit",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:cosmicstack-labs/mercury-agent",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:dagucloud/dagu",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:ekkolearnai/ekko-studio",
-      "type": "updated",
-      "fields": [
-        "categories",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:gptme/gptme",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:harnessrouter/harnessrouter",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
       "id": "github:janhq/jan",
       "type": "updated",
       "fields": [
@@ -12707,6 +12529,209 @@
     {
       "date": "2026-12-11",
       "id": "github:sadami3066/sora",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:masscodeio/masscode",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:sherwinvishesh/intelligent-model-router",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:gogoymh/ontology-anything",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:theoperatorlogs/operator-clipper",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "huggingface:ksyja/ksyjawan-2.2-ref",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "huggingface:lewtun/scaling-rl-from-one-agent-to-many",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "huggingface:forgis/saturn",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:singlebase.cloud",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:getmaxim.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:wordware.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:coderabbit.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:eraofai.org",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:danielmiessler/fabric",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:phil-haderer/pxc",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:razzant/claudexor",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:significant-gravitas/autogpt",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "platforms",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:simplexai-labs/linger",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:steel-dev/steel-browser",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:strelov1/freehire",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:sylinko/everywhere",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:tabularisdb/tabularis",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:the-vibe-company/quivr",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:thinkinaixyz/deepchat",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:tracer-cloud/opensre",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "github:unslothai/unsloth",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "urls.official",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "huggingface:briaai/bria-rmbg-3.0",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "huggingface:kulkas2pintu/wan222",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:geminicli.com",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:geminicli.com",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "platforms"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": "web:hermes-agent.nousresearch.com",
       "type": "unpublished"
     }
   ]

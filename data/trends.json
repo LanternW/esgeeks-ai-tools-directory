@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -48,6 +48,24 @@
       "rate": 12.436505404118419
     },
     {
+      "id": "github:simplexai-labs/linger",
+      "kind": "github_stars",
+      "delta": 819,
+      "from": 5927,
+      "to": 6746,
+      "days": 9,
+      "rate": 10.593568370232479
+    },
+    {
+      "id": "github:unslothai/unsloth",
+      "kind": "github_stars",
+      "delta": 2968,
+      "from": 80674,
+      "to": 83642,
+      "days": 9,
+      "rate": 10.446301584200409
+    },
+    {
       "id": "huggingface:akhaliq/unlimited-svg-zerogpu",
       "kind": "hf_likes",
       "delta": 78,
@@ -64,24 +82,6 @@
       "to": 247,
       "days": 10,
       "rate": 8.91942709905075
-    },
-    {
-      "id": "github:shinyobjectz/raea",
-      "kind": "github_stars",
-      "delta": 655,
-      "from": 5470,
-      "to": 6125,
-      "days": 9,
-      "rate": 8.81600364620246
-    },
-    {
-      "id": "github:purpledoubled/locally-uncensored",
-      "kind": "github_stars",
-      "delta": 585,
-      "from": 4783,
-      "to": 5368,
-      "days": 9,
-      "rate": 8.41487111404101
     },
     {
       "id": "huggingface:minimaxai/minimax-h3-image",
@@ -102,6 +102,15 @@
       "rate": 6.036016694554929
     },
     {
+      "id": "github:tracer-cloud/opensre",
+      "kind": "github_stars",
+      "delta": 631,
+      "from": 17736,
+      "to": 18367,
+      "days": 9,
+      "rate": 4.731405988845497
+    },
+    {
       "id": "huggingface:geovannyv3008/pro-realism-edit-studio",
       "kind": "hf_likes",
       "delta": 33,
@@ -109,24 +118,6 @@
       "to": 44,
       "days": 10,
       "rate": 4.225217037785567
-    },
-    {
-      "id": "github:rlaope/oh-my-hermes",
-      "kind": "github_stars",
-      "delta": 332,
-      "from": 6192,
-      "to": 6524,
-      "days": 9,
-      "rate": 4.2021949986635185
-    },
-    {
-      "id": "github:agent-of-empires/agent-of-empires",
-      "kind": "github_stars",
-      "delta": 273,
-      "from": 5134,
-      "to": 5407,
-      "days": 9,
-      "rate": 3.7916666666666665
     },
     {
       "id": "huggingface:intruzo/krea-2-turbo_v2",
@@ -138,6 +129,15 @@
       "rate": 3.5384615384615383
     },
     {
+      "id": "github:phil-haderer/pxc",
+      "kind": "github_stars",
+      "delta": 58,
+      "from": 234,
+      "to": 292,
+      "days": 9,
+      "rate": 3.4416668087621747
+    },
+    {
       "id": "github:tencent/loopforge",
       "kind": "github_stars",
       "delta": 268,
@@ -145,15 +145,6 @@
       "to": 6571,
       "days": 9,
       "rate": 3.362368948947017
-    },
-    {
-      "id": "github:rtk-ai/rtk",
-      "kind": "github_stars",
-      "delta": 984,
-      "from": 88183,
-      "to": 89167,
-      "days": 9,
-      "rate": 3.312680684911591
     },
     {
       "id": "github:josssphzhou/poki",
@@ -183,22 +174,13 @@
       "rate": 2.4296441144142484
     },
     {
-      "id": "github:ruvnet/ruflo",
+      "id": "github:strelov1/freehire",
       "kind": "github_stars",
-      "delta": 667,
-      "from": 82643,
-      "to": 83310,
+      "delta": 132,
+      "from": 3859,
+      "to": 3991,
       "days": 9,
-      "rate": 2.319484421445535
-    },
-    {
-      "id": "github:qingyuna/answer-me-with-html",
-      "kind": "github_stars",
-      "delta": 169,
-      "from": 6713,
-      "to": 6882,
-      "days": 9,
-      "rate": 2.055024533121559
+      "rate": 2.111256968297731
     },
     {
       "id": "github:opensec-git/pi-bolt",
@@ -210,6 +192,15 @@
       "rate": 1.9274459851351635
     },
     {
+      "id": "github:sous-labs/songe",
+      "kind": "github_stars",
+      "delta": 67,
+      "from": 1250,
+      "to": 1317,
+      "days": 9,
+      "rate": 1.8582456573545176
+    },
+    {
       "id": "huggingface:baka999/minimax-h3-image-mysticxxx-v5",
       "kind": "hf_likes",
       "delta": 17,
@@ -217,6 +208,15 @@
       "to": 56,
       "days": 10,
       "rate": 1.801996396010812
+    },
+    {
+      "id": "github:trailhq/trail-code",
+      "kind": "github_stars",
+      "delta": 192,
+      "from": 11585,
+      "to": 11777,
+      "days": 9,
+      "rate": 1.779991936361218
     }
   ]
 }
