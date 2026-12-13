@@ -1,35 +1,35 @@
 {
-  "startedAt": "2026-12-12T22:23:27.664Z",
-  "finishedAt": "2026-12-12T22:34:08.506Z",
+  "startedAt": "2026-12-13T21:51:41.710Z",
+  "finishedAt": "2026-12-13T22:02:18.301Z",
   "ok": true,
   "dryRun": false,
   "discovered": 65,
-  "admitted": 6,
-  "review": 6,
-  "rejected": 27,
-  "duplicates": 26,
+  "admitted": 7,
+  "review": 3,
+  "rejected": 25,
+  "duplicates": 30,
   "deferred": 0,
-  "reverified": 176,
-  "updated": 14,
-  "unpublished": 3,
-  "publishedTotal": 616,
-  "translationsDone": 19,
+  "reverified": 173,
+  "updated": 5,
+  "unpublished": 5,
+  "publishedTotal": 619,
+  "translationsDone": 13,
   "translationsFailed": 77,
   "translationsPending": 0,
-  "githubRateRemaining": 4806,
+  "githubRateRemaining": 4927,
   "perSource": {
     "github": {
       "candidates": 42,
-      "admitted": 4,
+      "admitted": 3,
       "review": 0,
-      "rejected": 12,
-      "duplicates": 26
+      "rejected": 10,
+      "duplicates": 29
     },
     "huggingface": {
-      "candidates": 3,
-      "admitted": 2,
-      "review": 1,
-      "rejected": 0,
+      "candidates": 5,
+      "admitted": 4,
+      "review": 0,
+      "rejected": 1,
       "duplicates": 0
     },
     "curated": {
@@ -40,18 +40,11 @@
       "duplicates": 0
     },
     "awesome-list": {
-      "candidates": 5,
+      "candidates": 4,
       "admitted": 0,
-      "review": 4,
-      "rejected": 1,
-      "duplicates": 0
-    },
-    "rss": {
-      "candidates": 1,
-      "admitted": 0,
-      "review": 1,
+      "review": 3,
       "rejected": 0,
-      "duplicates": 0
+      "duplicates": 1
     }
   },
   "sourceErrors": {}

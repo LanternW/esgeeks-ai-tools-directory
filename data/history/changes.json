@@ -1,182 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-11-03",
-      "id": "github:janhq/jan",
-      "type": "updated",
-      "fields": [
-        "name"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:javis603/token-monitor",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:kortix-ai/suna",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:langfuse/langfuse",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:lexmount/moli",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:lidge-jun/opencodex",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:linshenkx/prompt-optimizer",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:makecindy/cindy",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:mangiucugna/json_repair",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:nicedreamzapp/claude-code-local",
-      "type": "updated",
-      "fields": [
-        "name",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:open-webui/open-webui",
-      "type": "updated",
-      "fields": [
-        "name",
-        "description.original",
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:pacifio/atlas",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:palmier-io/palmier-pro",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:pbek/qownnotes",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:qwenlm/qwen-code",
-      "type": "updated",
-      "fields": [
-        "platforms",
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:strelov1/freehire",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:tabularisdb/tabularis",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:tracer-cloud/opensre",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:wangzan101/mika",
-      "type": "updated",
-      "fields": [
-        "urls.download"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:yifanfeng97/hyper-extract",
-      "type": "updated",
-      "fields": [
-        "categories",
-        "urls.download",
-        "localExecution"
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "id": "github:zackriya-solutions/meetily",
-      "type": "updated",
-      "fields": [
-        "description.original"
-      ]
-    },
-    {
       "date": "2026-11-04",
       "id": "github:ggml-org/llama.cpp",
       "type": "review"
@@ -12732,6 +12556,131 @@
     {
       "date": "2026-12-12",
       "id": "web:hermes-agent.nousresearch.com",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:codewithnitish01/openultron",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:mirabase/mirabase",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:multimodalart/minimax-h3-audio-to-video",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:dlebech/diffusers-streamlit",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:rchoks/wan777",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:hikaridawn/codecopsd-h3-image",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:naicoi/ltx25-image-audio-to-video",
+      "type": "added"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "web:hexabot.ai",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "web:aimlapi.com",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "web:callstack.ai/pr-reviewer",
+      "type": "review"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:sahenjp/rustxng",
+      "type": "published-after-review"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:sahenjp/rustxng",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:wangzan101/mika",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:wici-ai/inferssd",
+      "type": "updated",
+      "fields": [
+        "urls.download"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "github:youssofal/mtplx",
+      "type": "updated",
+      "fields": [
+        "description.original",
+        "categories",
+        "urls.download",
+        "localExecution"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:ast-1320/qwen-2511-plus-flux.2-klein",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:gradium/phonon",
+      "type": "updated",
+      "fields": [
+        "description.original"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:kulkas2pintu/wan777",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:m3st3rj4k3l/flux.2-klein-multi-lora-v2",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:prunaai/p-h3-image",
+      "type": "unpublished"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "huggingface:wank3r/minimax-h3",
       "type": "unpublished"
     }
   ]
