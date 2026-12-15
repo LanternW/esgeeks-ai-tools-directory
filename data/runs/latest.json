@@ -1,35 +1,35 @@
 {
-  "startedAt": "2026-12-13T21:51:41.710Z",
-  "finishedAt": "2026-12-13T22:02:18.301Z",
+  "startedAt": "2026-12-15T02:01:10.571Z",
+  "finishedAt": "2026-12-15T02:13:17.656Z",
   "ok": true,
   "dryRun": false,
-  "discovered": 65,
-  "admitted": 7,
-  "review": 3,
-  "rejected": 25,
-  "duplicates": 30,
+  "discovered": 76,
+  "admitted": 12,
+  "review": 8,
+  "rejected": 30,
+  "duplicates": 26,
   "deferred": 0,
-  "reverified": 173,
-  "updated": 5,
-  "unpublished": 5,
-  "publishedTotal": 619,
-  "translationsDone": 13,
-  "translationsFailed": 77,
+  "reverified": 172,
+  "updated": 18,
+  "unpublished": 0,
+  "publishedTotal": 633,
+  "translationsDone": 23,
+  "translationsFailed": 78,
   "translationsPending": 0,
-  "githubRateRemaining": 4927,
+  "githubRateRemaining": 4765,
   "perSource": {
     "github": {
-      "candidates": 42,
-      "admitted": 3,
-      "review": 0,
-      "rejected": 10,
-      "duplicates": 29
+      "candidates": 49,
+      "admitted": 6,
+      "review": 4,
+      "rejected": 13,
+      "duplicates": 26
     },
     "huggingface": {
-      "candidates": 5,
+      "candidates": 9,
       "admitted": 4,
-      "review": 0,
-      "rejected": 1,
+      "review": 3,
+      "rejected": 2,
       "duplicates": 0
     },
     "curated": {
@@ -41,11 +41,15 @@
     },
     "awesome-list": {
       "candidates": 4,
-      "admitted": 0,
-      "review": 3,
-      "rejected": 0,
-      "duplicates": 1
+      "admitted": 2,
+      "review": 1,
+      "rejected": 1,
+      "duplicates": 0
     }
   },
-  "sourceErrors": {}
+  "sourceErrors": {
+    "rss": [
+      "https://hnrss.org/show?q=AI&points=30: HTTP 502"
+    ]
+  }
 }

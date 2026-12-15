@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-15",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
     {
@@ -10,24 +10,6 @@
       "to": 658,
       "days": 10,
       "rate": 25.896280206235325
-    },
-    {
-      "id": "huggingface:google/cellgemma",
-      "kind": "hf_likes",
-      "delta": 200,
-      "from": 20,
-      "to": 220,
-      "days": 9,
-      "rate": 23.904572186687872
-    },
-    {
-      "id": "huggingface:ibm-granite/granite-docling-v2-playground",
-      "kind": "hf_likes",
-      "delta": 116,
-      "from": 37,
-      "to": 153,
-      "days": 10,
-      "rate": 12.436505404118419
     },
     {
       "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
@@ -48,6 +30,15 @@
       "rate": 10.593568370232479
     },
     {
+      "id": "github:jackwener/opencli",
+      "kind": "github_stars",
+      "delta": 1860,
+      "from": 31603,
+      "to": 33463,
+      "days": 11,
+      "rate": 10.454553883393002
+    },
+    {
       "id": "github:unslothai/unsloth",
       "kind": "github_stars",
       "delta": 2968,
@@ -55,24 +46,6 @@
       "to": 83642,
       "days": 9,
       "rate": 10.446301584200409
-    },
-    {
-      "id": "huggingface:akhaliq/unlimited-svg-zerogpu",
-      "kind": "hf_likes",
-      "delta": 78,
-      "from": 12,
-      "to": 90,
-      "days": 9,
-      "rate": 9.906009906014859
-    },
-    {
-      "id": "huggingface:kazufusa/minimax-h3-turbo-lora-uncensored-workflow",
-      "kind": "hf_likes",
-      "delta": 119,
-      "from": 128,
-      "to": 247,
-      "days": 10,
-      "rate": 8.91942709905075
     },
     {
       "id": "huggingface:hugging-apps/bfs-best-face-swap",
@@ -138,13 +111,13 @@
       "rate": 4.511659613021368
     },
     {
-      "id": "huggingface:geovannyv3008/pro-realism-edit-studio",
-      "kind": "hf_likes",
-      "delta": 33,
-      "from": 11,
-      "to": 44,
-      "days": 10,
-      "rate": 4.225217037785567
+      "id": "github:cattmonkey/chaosintelligence",
+      "kind": "github_stars",
+      "delta": 89,
+      "from": 383,
+      "to": 472,
+      "days": 11,
+      "rate": 4.2770670488566935
     },
     {
       "id": "huggingface:cereeenn120/minimax-h3-turbo-lora-unrestricted-ref2va",
@@ -156,6 +129,15 @@
       "rate": 4.008918628686366
     },
     {
+      "id": "github:javis603/token-monitor",
+      "kind": "github_stars",
+      "delta": 254,
+      "from": 4105,
+      "to": 4359,
+      "days": 11,
+      "rate": 3.9404716070746213
+    },
+    {
       "id": "github:vincentwei1021/anything2explainer",
       "kind": "github_stars",
       "delta": 240,
@@ -163,6 +145,15 @@
       "to": 4076,
       "days": 10,
       "rate": 3.8499921462913926
+    },
+    {
+      "id": "github:comfy-org/comfyui",
+      "kind": "github_stars",
+      "delta": 1440,
+      "from": 149907,
+      "to": 151347,
+      "days": 11,
+      "rate": 3.718597049473276
     },
     {
       "id": "huggingface:thomwolf/hub-galaxy",
@@ -192,15 +183,6 @@
       "rate": 3.2275664876322323
     },
     {
-      "id": "github:josssphzhou/poki",
-      "kind": "github_stars",
-      "delta": 155,
-      "from": 2415,
-      "to": 2570,
-      "days": 9,
-      "rate": 3.121930541229198
-    },
-    {
       "id": "huggingface:kandinskylab/kandinsky-6.0-vsr-demo",
       "kind": "hf_likes",
       "delta": 25,
@@ -217,6 +199,24 @@
       "to": 222,
       "days": 10,
       "rate": 2.626128657194451
+    },
+    {
+      "id": "github:linshenkx/prompt-optimizer",
+      "kind": "github_stars",
+      "delta": 534,
+      "from": 43145,
+      "to": 43679,
+      "days": 11,
+      "rate": 2.5693573918603274
+    },
+    {
+      "id": "github:youssofal/mtplx",
+      "kind": "github_stars",
+      "delta": 132,
+      "from": 2891,
+      "to": 3023,
+      "days": 10,
+      "rate": 2.434032758803434
     }
   ]
 }
