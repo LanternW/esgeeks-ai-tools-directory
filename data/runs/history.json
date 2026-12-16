@@ -2352,6 +2352,57 @@
           "https://hnrss.org/show?q=AI&points=30: HTTP 502"
         ]
       }
+    },
+    {
+      "startedAt": "2026-12-16T02:27:05.375Z",
+      "finishedAt": "2026-12-16T02:38:31.576Z",
+      "ok": true,
+      "dryRun": false,
+      "discovered": 77,
+      "admitted": 14,
+      "review": 7,
+      "rejected": 29,
+      "duplicates": 27,
+      "deferred": 0,
+      "reverified": 171,
+      "updated": 30,
+      "unpublished": 4,
+      "publishedTotal": 644,
+      "translationsDone": 22,
+      "translationsFailed": 79,
+      "translationsPending": 0,
+      "githubRateRemaining": 4773,
+      "perSource": {
+        "github": {
+          "candidates": 47,
+          "admitted": 6,
+          "review": 3,
+          "rejected": 11,
+          "duplicates": 27
+        },
+        "huggingface": {
+          "candidates": 14,
+          "admitted": 8,
+          "review": 2,
+          "rejected": 4,
+          "duplicates": 0
+        },
+        "curated": {
+          "candidates": 14,
+          "admitted": 0,
+          "review": 0,
+          "rejected": 14,
+          "duplicates": 0
+        },
+        "awesome-list": {
+          "candidates": 2,
+          "admitted": 0,
+          "review": 2,
+          "rejected": 0,
+          "duplicates": 0
+        }
+      },
+      "sourceErrors": {}
     }
   ]
 }

@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "basis": "Crecimiento de estrellas de GitHub / likes de Hugging Face en 7 días según historial propio",
   "trends": [
+    {
+      "id": "github:beautifulrem/forge-neo-remi",
+      "kind": "github_stars",
+      "delta": 1671,
+      "from": 2367,
+      "to": 4038,
+      "days": 11,
+      "rate": 33.9889794497873
+    },
     {
       "id": "github:wzc520pyfm/open-intelligent-ui",
       "kind": "github_stars",
@@ -10,6 +19,15 @@
       "to": 658,
       "days": 10,
       "rate": 25.896280206235325
+    },
+    {
+      "id": "github:atomicbot-ai/atomic-chat",
+      "kind": "github_stars",
+      "delta": 761,
+      "from": 2230,
+      "to": 2991,
+      "days": 11,
+      "rate": 15.937391210499014
     },
     {
       "id": "huggingface:daankular/qwen-image-2.1-uncensored-aio-loras",
@@ -21,15 +39,6 @@
       "rate": 12.276134911774676
     },
     {
-      "id": "github:simplexai-labs/linger",
-      "kind": "github_stars",
-      "delta": 819,
-      "from": 5927,
-      "to": 6746,
-      "days": 9,
-      "rate": 10.593568370232479
-    },
-    {
       "id": "github:jackwener/opencli",
       "kind": "github_stars",
       "delta": 1860,
@@ -39,13 +48,13 @@
       "rate": 10.454553883393002
     },
     {
-      "id": "github:unslothai/unsloth",
+      "id": "github:microsoft/tokeneconomizer",
       "kind": "github_stars",
-      "delta": 2968,
-      "from": 80674,
-      "to": 83642,
-      "days": 9,
-      "rate": 10.446301584200409
+      "delta": 932,
+      "from": 8363,
+      "to": 9295,
+      "days": 12,
+      "rate": 10.16109397349239
     },
     {
       "id": "huggingface:hugging-apps/bfs-best-face-swap",
@@ -55,6 +64,15 @@
       "to": 1326,
       "days": 10,
       "rate": 8.253910693864258
+    },
+    {
+      "id": "github:anil-matcha/open-generative-ai",
+      "kind": "github_stars",
+      "delta": 1307,
+      "from": 37757,
+      "to": 39064,
+      "days": 11,
+      "rate": 6.721860247692983
     },
     {
       "id": "github:wangzan101/mika",
@@ -75,6 +93,15 @@
       "rate": 6.461623427559643
     },
     {
+      "id": "github:mervinpraison/praisonai",
+      "kind": "github_stars",
+      "delta": 638,
+      "from": 9856,
+      "to": 10494,
+      "days": 12,
+      "rate": 6.41019907101349
+    },
+    {
       "id": "huggingface:aet256/qwen-image-edit-rapid-aio-loras-experimental",
       "kind": "hf_likes",
       "delta": 130,
@@ -82,6 +109,15 @@
       "to": 675,
       "days": 10,
       "rate": 5.32948040099012
+    },
+    {
+      "id": "github:mdiri-ai/soduwork",
+      "kind": "github_stars",
+      "delta": 495,
+      "from": 9942,
+      "to": 10437,
+      "days": 12,
+      "rate": 4.951981188792555
     },
     {
       "id": "huggingface:pramallc/ben3",
@@ -93,13 +129,13 @@
       "rate": 4.947178617271307
     },
     {
-      "id": "github:tracer-cloud/opensre",
+      "id": "github:aientech/dossier",
       "kind": "github_stars",
-      "delta": 631,
-      "from": 17736,
-      "to": 18367,
-      "days": 9,
-      "rate": 4.731405988845497
+      "delta": 358,
+      "from": 5625,
+      "to": 5983,
+      "days": 11,
+      "rate": 4.752258911055799
     },
     {
       "id": "huggingface:daankular/h3eros",
@@ -165,15 +201,6 @@
       "rate": 3.585685828003181
     },
     {
-      "id": "github:phil-haderer/pxc",
-      "kind": "github_stars",
-      "delta": 58,
-      "from": 234,
-      "to": 292,
-      "days": 9,
-      "rate": 3.4416668087621747
-    },
-    {
       "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
       "kind": "github_stars",
       "delta": 461,
@@ -183,40 +210,13 @@
       "rate": 3.2275664876322323
     },
     {
-      "id": "huggingface:kandinskylab/kandinsky-6.0-vsr-demo",
-      "kind": "hf_likes",
-      "delta": 25,
-      "from": 29,
-      "to": 54,
-      "days": 10,
-      "rate": 2.81271975231506
-    },
-    {
-      "id": "huggingface:baka999/minimax-h3-turbo-lora-uncensored",
-      "kind": "hf_likes",
-      "delta": 40,
-      "from": 182,
-      "to": 222,
-      "days": 10,
-      "rate": 2.626128657194451
-    },
-    {
-      "id": "github:linshenkx/prompt-optimizer",
+      "id": "github:can1357/oh-my-pi",
       "kind": "github_stars",
-      "delta": 534,
-      "from": 43145,
-      "to": 43679,
+      "delta": 650,
+      "from": 40564,
+      "to": 41214,
       "days": 11,
-      "rate": 2.5693573918603274
-    },
-    {
-      "id": "github:youssofal/mtplx",
-      "kind": "github_stars",
-      "delta": 132,
-      "from": 2891,
-      "to": 3023,
-      "days": 10,
-      "rate": 2.434032758803434
+      "rate": 3.2253397902690293
     }
   ]
 }
