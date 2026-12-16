@@ -21,6 +21,15 @@
       "rate": 25.896280206235325
     },
     {
+      "id": "huggingface:webml-community/qwen4-webgpu",
+      "kind": "hf_likes",
+      "delta": 128,
+      "from": 11,
+      "to": 139,
+      "days": 11,
+      "rate": 16.388720631410685
+    },
+    {
       "id": "github:atomicbot-ai/atomic-chat",
       "kind": "github_stars",
       "delta": 761,
@@ -39,6 +48,15 @@
       "rate": 12.276134911774676
     },
     {
+      "id": "github:nano-muse/nanomuse",
+      "kind": "github_stars",
+      "delta": 690,
+      "from": 3902,
+      "to": 4592,
+      "days": 11,
+      "rate": 10.975912161332166
+    },
+    {
       "id": "github:jackwener/opencli",
       "kind": "github_stars",
       "delta": 1860,
@@ -55,6 +73,24 @@
       "to": 9295,
       "days": 12,
       "rate": 10.16109397349239
+    },
+    {
+      "id": "huggingface:trl-lib/trl-recipes",
+      "kind": "hf_likes",
+      "delta": 76,
+      "from": 18,
+      "to": 94,
+      "days": 11,
+      "rate": 9.216353751380653
+    },
+    {
+      "id": "github:nexu-io/openmotion",
+      "kind": "github_stars",
+      "delta": 1229,
+      "from": 18842,
+      "to": 20071,
+      "days": 11,
+      "rate": 8.941552162288687
     },
     {
       "id": "huggingface:hugging-apps/bfs-best-face-swap",
@@ -82,6 +118,15 @@
       "to": 11355,
       "days": 10,
       "rate": 6.55618014106847
+    },
+    {
+      "id": "github:netease-youdao/lobsterai",
+      "kind": "github_stars",
+      "delta": 514,
+      "from": 6246,
+      "to": 6760,
+      "days": 11,
+      "rate": 6.477848090461861
     },
     {
       "id": "huggingface:dlouapre/looped-transformers",
@@ -172,51 +217,6 @@
       "to": 4359,
       "days": 11,
       "rate": 3.9404716070746213
-    },
-    {
-      "id": "github:vincentwei1021/anything2explainer",
-      "kind": "github_stars",
-      "delta": 240,
-      "from": 3836,
-      "to": 4076,
-      "days": 10,
-      "rate": 3.8499921462913926
-    },
-    {
-      "id": "github:comfy-org/comfyui",
-      "kind": "github_stars",
-      "delta": 1440,
-      "from": 149907,
-      "to": 151347,
-      "days": 11,
-      "rate": 3.718597049473276
-    },
-    {
-      "id": "huggingface:thomwolf/hub-galaxy",
-      "kind": "hf_likes",
-      "delta": 30,
-      "from": 20,
-      "to": 50,
-      "days": 10,
-      "rate": 3.585685828003181
-    },
-    {
-      "id": "github:wanshuiyin/auto-claude-code-research-in-sleep",
-      "kind": "github_stars",
-      "delta": 461,
-      "from": 20351,
-      "to": 20812,
-      "days": 10,
-      "rate": 3.2275664876322323
-    },
-    {
-      "id": "github:can1357/oh-my-pi",
-      "kind": "github_stars",
-      "delta": 650,
-      "from": 40564,
-      "to": 41214,
-      "days": 11,
-      "rate": 3.2253397902690293
     }
   ]
 }

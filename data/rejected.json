@@ -4145,6 +4145,61 @@
     "source": "https://getcalmo.com/",
     "rules": "2026-11-01.2"
   },
+  "github:stacklok/toolhive": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Toolhive",
+    "source": "https://github.com/stacklok/toolhive",
+    "rules": "2026-11-01.2"
+  },
+  "github:iamvista/awesome-academic-map-tw": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (iamvista/awesome-academic-map-tw)"
+    ],
+    "name": "Awesome academic map tw",
+    "source": "https://github.com/iamvista/awesome-academic-map-tw",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:upstage/ko-freshqa-leaderboard": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA",
+      "RECHAZO isTool: nombre de colección/recurso (upstage/ko-freshqa-leaderboard)"
+    ],
+    "name": "Ko-FreshQA Leaderboard",
+    "source": "https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:poij3012/myspace": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO isTool: no es una herramienta: \"model card\""
+    ],
+    "name": "Qwen Image 2.1 Uncensored",
+    "source": "https://huggingface.co/spaces/Poij3012/Myspace",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:eyov/aud2stm2mdi": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Audio to Stems to MIDI Converter",
+    "source": "https://huggingface.co/spaces/eyov/Aud2Stm2Mdi",
+    "rules": "2026-11-01.2"
+  },
+  "huggingface:neurips-2026-mlintern-repro/neurips26-submission-form": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO aiEvidence: sin evidencia de uso de IA"
+    ],
+    "name": "Submit · NeurIPS 2026 Repro Hackathon",
+    "source": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form",
+    "rules": "2026-11-01.2"
+  },
   "curated:photoroom.com": {
     "at": "2026-12-16",
     "reasons": [
@@ -4271,59 +4326,22 @@
     "source": "https://upscayl.org/",
     "rules": "2026-11-01.2"
   },
-  "github:stacklok/toolhive": {
+  "huggingface:valira-ai/slo-ocr-benchmark": {
+    "at": "2026-12-16",
+    "reasons": [
+      "RECHAZO isTool: nombre de colección/recurso (valira-ai/slo-ocr-benchmark)"
+    ],
+    "name": "slOCR Benchmark",
+    "source": "https://huggingface.co/spaces/valira-ai/slo-ocr-benchmark",
+    "rules": "2026-11-01.2"
+  },
+  "web:codeflash.ai": {
     "at": "2026-12-16",
     "reasons": [
       "RECHAZO aiEvidence: sin evidencia de uso de IA"
     ],
-    "name": "Toolhive",
-    "source": "https://github.com/stacklok/toolhive",
-    "rules": "2026-11-01.2"
-  },
-  "github:iamvista/awesome-academic-map-tw": {
-    "at": "2026-12-16",
-    "reasons": [
-      "RECHAZO isTool: nombre de colección/recurso (iamvista/awesome-academic-map-tw)"
-    ],
-    "name": "Awesome academic map tw",
-    "source": "https://github.com/iamvista/awesome-academic-map-tw",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:upstage/ko-freshqa-leaderboard": {
-    "at": "2026-12-16",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA",
-      "RECHAZO isTool: nombre de colección/recurso (upstage/ko-freshqa-leaderboard)"
-    ],
-    "name": "Ko-FreshQA Leaderboard",
-    "source": "https://huggingface.co/spaces/upstage/ko-freshqa-leaderboard",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:poij3012/myspace": {
-    "at": "2026-12-16",
-    "reasons": [
-      "RECHAZO isTool: no es una herramienta: \"model card\""
-    ],
-    "name": "Qwen Image 2.1 Uncensored",
-    "source": "https://huggingface.co/spaces/Poij3012/Myspace",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:eyov/aud2stm2mdi": {
-    "at": "2026-12-16",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Audio to Stems to MIDI Converter",
-    "source": "https://huggingface.co/spaces/eyov/Aud2Stm2Mdi",
-    "rules": "2026-11-01.2"
-  },
-  "huggingface:neurips-2026-mlintern-repro/neurips26-submission-form": {
-    "at": "2026-12-16",
-    "reasons": [
-      "RECHAZO aiEvidence: sin evidencia de uso de IA"
-    ],
-    "name": "Submit · NeurIPS 2026 Repro Hackathon",
-    "source": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form",
+    "name": "Codeflash",
+    "source": "https://www.codeflash.ai/",
     "rules": "2026-11-01.2"
   }
 }
